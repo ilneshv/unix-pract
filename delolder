@@ -10,7 +10,7 @@ usage() {
 	echo "Usage: ./delolder [-v|-d] N [--] dirs"
  	echo "	    -v : verbose"
 	echo "	    -d : dry run"
-	echo "	    -u : usage"
+	echo "	    -u or -h : usage"
 }
 
 
@@ -23,7 +23,7 @@ while [ $# -gt 0 ]; do
 		case "$1" in
 			-v) verbose=true ;;
 			-d) dry_run=true ;;
-			-u)
+			-u|-h)
 				usage
 				exit 0
 				;;
