@@ -7,10 +7,10 @@ dirs=()
 end_of_opts=false
 
 usage() {
-	echo "Usage: ./delolder [-v|-d] N [--] dirs" >&2
- 	echo "	    -v : verbose" >&2
-	echo "	    -d : dry run" >&2
-	echo "	    -u : usage" >&2
+	echo "Usage: ./delolder [-v|-d] N [--] dirs"
+ 	echo "	    -v : verbose"
+	echo "	    -d : dry run"
+	echo "	    -u : usage"
 }
 
 
